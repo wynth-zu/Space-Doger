@@ -1,0 +1,13 @@
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\bin\Debug\Space Dodger.exe.config
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\bin\Debug\Space Dodger.exe
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\bin\Debug\Space Dodger.pdb
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space Dodger.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\SpaceDodger.FormGame.resources
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\SpaceDodger.FormMenu.resources
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\SpaceDodger.FormResult.resources
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\SpaceDodger.FormRules.resources
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space_Dodger.Properties.Resources.resources
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space Dodger.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space Dodger.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space Dodger.exe
+C:\Users\Student\source\repos\Space Dodger\Space Dodger\obj\Debug\Space Dodger.pdb
